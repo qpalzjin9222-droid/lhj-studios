@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>LHJ STUDIOS 문의</title>
+<meta name="claude:search" content="Inquiry page of LHJ STUDIOS, a creator of short emotional AI animations. A single paper letter with a wax seal offers three ways to write: Gmail, a mail app, or copying the address with a short form. Lists the kinds of work taken on. Korean and English.">
+<meta name="description" content="LHJ STUDIOS 광고·협업 문의. 한 줄의 상상에서부터 함께 시작할 수 있어요.">
+<meta property="og:title" content="LHJ STUDIOS 광고·협업 문의"><meta property="og:description" content="한 줄의 상상에서부터 함께 시작할 수 있어요."><meta property="og:type" content="website">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Pinyon+Script&display=swap">
+<style>
+:root{color-scheme:light;--ink:#2a1613;--wax:#6b1020;--deep:#430b16;--cream:#f1e6d5;--soft:#5b3f38;--serif:"Gowun Batang","Nanum Myeongjo",serif;--script:"Pinyon Script","Snell Roundhand",cursive}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100svh;display:flex;flex-direction:column;background:var(--deep);color:var(--cream);font:17px/1.75 var(--serif);word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}
+h1,h2,p,ul{margin:0}
+a,button{font:inherit;color:inherit;-webkit-tap-highlight-color:#0000}button{cursor:pointer}
+img{display:block;max-width:100%}
+:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+header,footer{display:flex;align-items:center;gap:6px 20px;width:min(1080px,100%);margin:auto;padding:10px max(4vw,18px)}
+header{margin-top:0}header a{margin-right:auto;font-weight:700;letter-spacing:.06em;text-decoration:none}
+header button{min-height:44px;padding:0 9px;border:0;background:none;font-size:15px;opacity:.75}
+header button[aria-pressed=true]{opacity:1;font-weight:700;text-decoration:underline 1px;text-underline-offset:7px}
+main{position:relative;width:min(1080px,100% - 2*max(4vw,14px));margin:auto;padding:clamp(24px,4.4vw,56px);display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px clamp(28px,5vw,64px);background:#e5d8c2 url(../assets/paper.jpg) center/cover;color:var(--ink);box-shadow:0 30px 60px #14030799;animation:up .6s cubic-bezier(.2,.8,.2,1)}
+@keyframes up{from{opacity:0;transform:translateY(24px)}}
+h1{font-size:clamp(28px,3.7vw,44px);line-height:1.35;text-wrap:balance}
+.lead{margin-top:14px;max-width:32em}
+#addr{margin-top:24px;font-size:20px;font-weight:700;overflow-wrap:anywhere;user-select:all}
+.act{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border:1px solid;border-radius:2px;background:none;text-decoration:none}
+.btn:hover{background:#c79a5526}
+.btn.first{background:var(--wax);border-color:var(--wax);color:#f8ecdc;font-weight:700}.btn.first:hover{background:#861a2e}
+#told{margin-top:12px;min-height:1.75em;font-size:16px;color:var(--soft)}
+figure{margin:0;position:relative;align-self:center;justify-self:center;width:min(100%,330px)}
+figure>img:first-child{width:100%;height:auto;padding:9px;background:#f8efdf;box-shadow:0 10px 24px #2a161366;transform:rotate(1.6deg)}
+#wax{position:absolute;width:88px;height:auto;left:-26px;bottom:-26px;filter:drop-shadow(0 5px 6px #2a161370)}
+#jobs{grid-column:1/-1;list-style:none;padding:20px 0 0;border-top:1px solid #2a161340;display:flex;flex-wrap:wrap;gap:4px 26px;font-size:16px;color:var(--soft)}
+#proof{grid-column:1/-1;margin-top:-18px;font-weight:700;color:var(--wax)}
+footer{margin-bottom:0;flex-wrap:wrap;justify-content:space-between;font-size:15px}
+footer p{opacity:.78}footer a{min-height:44px;display:inline-flex;align-items:center;text-underline-offset:6px;text-decoration-thickness:1px}
+@media not all and (hover:hover) and (pointer:fine){#gmail{display:none}}
+@media(max-width:760px){
+  main{grid-template-columns:minmax(0,1fr);padding:24px 20px 26px;gap:22px}
+  figure{grid-row:1;width:min(52vw,210px)}#wax{width:60px;left:-20px;bottom:-16px}
+  .btn{flex:1 1 100%}#jobs{display:block;padding-top:16px}
+}
+@media(prefers-reduced-motion:reduce){main{animation:none}}
+</style>
+</head>
+<body>
+<header><a href="../">LHJ STUDIOS</a><button data-lang="ko" lang="ko" aria-label="한국어">KO</button><button data-lang="en" lang="en" aria-label="English">EN</button></header>
+<main>
+  <div>
+    <h1 data-t="askTitle"></h1>
+    <p class="lead" data-t="askText"></p>
+    <p id="addr"></p>
+    <div class="act"><a class="btn" id="gmail" data-t="byGmail" target="_blank" rel="noopener"></a><a class="btn" id="app" data-t="byApp"></a><button class="btn" id="copy" data-t="byCopy"></button></div>
+    <p id="told" role="status"></p>
+  </div>
+  <figure><img src="../assets/letter-friend.webp" alt="" width="720" height="778"><img id="wax" src="../assets/seal.webp" alt="" width="560" height="577"></figure>
+  <ul id="jobs"></ul>
+  <p id="proof"></p>
+</main>
+<footer><p data-t="rights"></p><a href="../#works" data-t="seeFirst"></a></footer>
+
+<script src="../content.js"></script>
+<script>
+{
+  /* 문의만 바로 보여 주는 화면이에요. 글과 메일 주소는 모두 ../content.js 에서 가져와요 */
+  const $=id=>document.getElementById(id),all=(q,f)=>document.querySelectorAll(q).forEach(f),enc=encodeURIComponent;
+  const keep=(k,v)=>{try{if(v)localStorage.setItem(k,v);return localStorage.getItem(k)}catch{return null}};
+  const pc=matchMedia('(hover:hover) and (pointer:fine)').matches;
+  let T,form;
+  function setLang(l){
+    T=TEXT[l];document.documentElement.lang=l;document.title='LHJ STUDIOS '+T.pageTitle;
+    all('[data-t]',e=>e.textContent=T[e.dataset.t]);all('[data-lang]',b=>b.setAttribute('aria-pressed',b.dataset.lang===l));
+    const body=T.body('').join('\r\n'),v=SITE.views[l];form=[SITE.email,T.subjAd,body].join('\n\n');
+    $('gmail').href=`https://mail.google.com/mail/?view=cm&fs=1&to=${enc(SITE.email)}&su=${enc(T.subjAd)}&body=${enc(body)}`;
+    $('app').href=`mailto:${SITE.email}?subject=${enc(T.subjAd)}&body=${enc(body)}`;
+    $('addr').textContent=SITE.email;$('told').textContent=T.writeText;
+    $('proof').textContent=T.proof(v.num.toLocaleString('en-US')+v.unit,v.date);
+    $('jobs').replaceChildren(...SITE.jobs.map(j=>{const li=document.createElement('li');li.textContent=j[l][0];return li}));
+  }
+  $(pc?'gmail':'app').classList.add('first');
+  $('app').onclick=()=>{$('told').textContent=T.appNote};
+  $('copy').onclick=async()=>{let k='formCopied';try{await navigator.clipboard.writeText(form)}catch{k='copyFail'}$('told').textContent=T[k]};
+  all('[data-lang]',b=>b.onclick=()=>{setLang(b.dataset.lang);keep('lang',b.dataset.lang)});
+  const asked=new URLSearchParams(location.search).get('lang')||keep('lang');
+  setLang(TEXT[asked]?asked:'ko');
+}
+</script>
+</body>
+</html>
