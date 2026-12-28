@@ -62,8 +62,10 @@ const TEXT={
     askTitle:'어떤 장면을 함께 만들어 볼까요?',
     askText:'브랜드명과 만들고 싶은 장면, 희망 일정을 알려주세요. 아직 구체적인 기획이 없어도 괜찮습니다. 한 줄의 상상에서부터 함께 시작할 수 있어요.',
     copy:'이메일 주소 복사',copied:'복사했어요.',copyFail:'복사하지 못했어요. 위 주소를 길게 눌러 복사해 주세요.',
-    mailNote:'메일 앱이 열리지 않으면 위 주소를 복사해 보내 주세요.',
-    snsTitle:'다음 이야기는 이곳에서 먼저 도착해요.',seal2:'편지 다시 봉하기',newTab:'새 창',
+    mailNote:'문의 버튼을 누르면 보내는 방법을 고를 수 있어요.',
+    writeTitle:'어떻게 보내시겠어요?',writeText:'제목과 적을 내용은 미리 채워 두었어요.',byGmail:'Gmail로 쓰기',byApp:'메일 앱으로 쓰기',byCopy:'주소와 양식 복사',
+    formCopied:'복사했어요. 쓰시는 메일에 붙여 넣어 보내 주세요.',appNote:'메일 앱이 열리지 않으면 ‘주소와 양식 복사’를 눌러 주세요.',
+    snsTitle:'다음 이야기는 이곳에서 먼저 도착해요.',rights:'© 2026 LHJ STUDIOS. 무단 복제와 재업로드를 금지합니다.',seal2:'편지 다시 봉하기',newTab:'새 창',
     subjAd:'[LHJ STUDIOS] 광고·협업 문의',subjGeneral:'[LHJ STUDIOS] 일반 문의',
     body:ref=>['브랜드명 / 회사명 : ','담당자명 : ','연락처 : ','문의 분야 : ','제작하고 싶은 내용 : ','참고 영상 : '+ref,'희망 일정 : ','예산 범위 : ','기타 요청사항 : ']},
   en:{
@@ -88,8 +90,10 @@ const TEXT={
     askTitle:'What scene shall we make together?',
     askText:'Tell me your brand, the scene you have in mind and when you need it. It’s fine if there’s no detailed plan yet. We can start from a single line of imagination.',
     copy:'Copy email address',copied:'Copied.',copyFail:'It didn’t copy. Press and hold the address above to copy it.',
-    mailNote:'If your mail app doesn’t open, copy the address above and write to me there.',
-    snsTitle:'The next story arrives here first.',seal2:'Seal the letter again',newTab:'new tab',
+    mailNote:'Press an inquiry button to choose how you’d like to write.',
+    writeTitle:'How would you like to write?',writeText:'The subject and a short form are already filled in.',byGmail:'Write in Gmail',byApp:'Use my mail app',byCopy:'Copy address and form',
+    formCopied:'Copied. Paste it into the mail service you use.',appNote:'If your mail app doesn’t open, press “Copy address and form”.',
+    snsTitle:'The next story arrives here first.',rights:'© 2026 LHJ STUDIOS. All rights reserved. Please do not copy or re-upload.',seal2:'Seal the letter again',newTab:'new tab',
     subjAd:'[LHJ STUDIOS] Ad / Collaboration inquiry',subjGeneral:'[LHJ STUDIOS] General inquiry',
     body:ref=>['Brand / Company: ','Contact person: ','Phone or email: ','Type of work: ','What you’d like to make: ','Reference film: '+ref,'Preferred schedule: ','Budget range: ','Anything else: ']}
 };
